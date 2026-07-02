@@ -1,0 +1,79 @@
+{
+  "_ghi_chu": "Giá tham khảo, cập nhật thủ công. matchKeywords khớp với tên app trong Registry (không phân biệt hoa thường). freeAlternative (nếu có): gợi ý phần mềm thay thế MIỄN PHÍ tương đương, hiển thị khi app đang chưa có bản quyền hợp lệ.",
+  "products": [
+    {
+      "name": "Windows 11 Home",
+      "matchKeywords": ["windows 11 home"],
+      "priceVND": "3.200.000 - 3.500.000",
+      "buyAt": "Microsoft Store chính thức / đại lý ủy quyền",
+      "url": "https://www.microsoft.com/vi-vn/windows"
+    },
+    {
+      "name": "Windows 11 Pro",
+      "matchKeywords": ["windows 11 pro", "windows 10 pro"],
+      "priceVND": "5.000.000 - 5.500.000",
+      "buyAt": "Microsoft Store chính thức / đại lý ủy quyền",
+      "url": "https://www.microsoft.com/vi-vn/windows"
+    },
+    {
+      "name": "Microsoft 365 Personal",
+      "matchKeywords": ["microsoft 365", "office 365"],
+      "priceVND": "1.299.000 / năm",
+      "buyAt": "Microsoft chính thức",
+      "url": "https://www.microsoft.com/vi-vn/microsoft-365",
+      "freeAlternative": {
+        "name": "LibreOffice",
+        "note": "Bộ văn phòng mã nguồn mở, miễn phí, đọc/ghi được định dạng .docx/.xlsx/.pptx",
+        "url": "https://www.libreoffice.org/"
+      }
+    },
+    {
+      "name": "Microsoft Office 2021 Home & Student",
+      "matchKeywords": ["office", "office 2021", "office 2019"],
+      "priceVND": "3.900.000 (mua 1 lần)",
+      "buyAt": "Microsoft chính thức / đại lý",
+      "url": "https://www.microsoft.com/vi-vn/microsoft-365/buy/compare-all-microsoft-365-products",
+      "freeAlternative": {
+        "name": "LibreOffice",
+        "note": "Bộ văn phòng mã nguồn mở, miễn phí, đọc/ghi được định dạng .docx/.xlsx/.pptx",
+        "url": "https://www.libreoffice.org/"
+      }
+    },
+    {
+      "name": "Adobe Acrobat Pro",
+      "matchKeywords": ["adobe acrobat", "acrobat pro"],
+      "priceVND": "~450.000 / tháng",
+      "buyAt": "Adobe chính thức",
+      "url": "https://www.adobe.com/vn_en/acrobat.html",
+      "freeAlternative": {
+        "name": "PDF24 Creator",
+        "note": "Freeware chính thức, tạo/chỉnh sửa/ghép PDF cơ bản miễn phí",
+        "url": "https://tools.pdf24.org/"
+      }
+    },
+    {
+      "name": "Adobe Photoshop",
+      "matchKeywords": ["adobe photoshop", "photoshop"],
+      "priceVND": "~600.000 / tháng",
+      "buyAt": "Adobe Creative Cloud",
+      "url": "https://www.adobe.com/vn_en/products/photoshop.html",
+      "freeAlternative": {
+        "name": "GIMP",
+        "note": "Phần mềm chỉnh sửa ảnh mã nguồn mở, miễn phí, tính năng tương đương ở mức cơ bản-nâng cao",
+        "url": "https://www.gimp.org/"
+      }
+    },
+    {
+      "name": "WinRAR",
+      "matchKeywords": ["winrar"],
+      "priceVND": "~700.000 (1 lần)",
+      "buyAt": "win-rar.com chính thức",
+      "url": "https://www.win-rar.com/",
+      "freeAlternative": {
+        "name": "7-Zip",
+        "note": "Mã nguồn mở, miễn phí, hỗ trợ nén/giải nén .rar/.zip/.7z tương đương",
+        "url": "https://www.7-zip.org/"
+      }
+    }
+  ]
+}

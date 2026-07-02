@@ -1,0 +1,33 @@
+{
+  "_ghi_chu": "Ngày hết hỗ trợ (End of Support) chính thức của từng phiên bản Windows 10/11, theo Microsoft Lifecycle (learn.microsoft.com/lifecycle). Dữ liệu TĨNH, công khai, không suy đoán. editionClass: 'HomePro' áp dụng cho Home/Pro/Pro Education/Pro for Workstations; 'EnterpriseEducation' áp dụng cho Enterprise/Education/IoT Enterprise (thường có thêm 12 tháng hỗ trợ so với Home/Pro cùng version). Cập nhật thủ công khi Microsoft công bố version mới — không cần build lại code.",
+  "entries": [
+    { "productFamily": "Windows 11", "version": "24H2", "editionClass": "HomePro", "eolDate": "2026-10-13" },
+    { "productFamily": "Windows 11", "version": "24H2", "editionClass": "EnterpriseEducation", "eolDate": "2027-10-12" },
+    { "productFamily": "Windows 11", "version": "23H2", "editionClass": "HomePro", "eolDate": "2025-11-11" },
+    { "productFamily": "Windows 11", "version": "23H2", "editionClass": "EnterpriseEducation", "eolDate": "2026-11-10" },
+    { "productFamily": "Windows 11", "version": "22H2", "editionClass": "HomePro", "eolDate": "2024-10-08" },
+    { "productFamily": "Windows 11", "version": "22H2", "editionClass": "EnterpriseEducation", "eolDate": "2025-10-14" },
+    { "productFamily": "Windows 11", "version": "21H2", "editionClass": "HomePro", "eolDate": "2023-10-10" },
+    { "productFamily": "Windows 11", "version": "21H2", "editionClass": "EnterpriseEducation", "eolDate": "2024-10-08" },
+
+    { "productFamily": "Windows 10", "version": "22H2", "editionClass": "HomePro", "eolDate": "2025-10-14" },
+    { "productFamily": "Windows 10", "version": "22H2", "editionClass": "EnterpriseEducation", "eolDate": "2025-10-14" },
+    { "productFamily": "Windows 10", "version": "21H2", "editionClass": "HomePro", "eolDate": "2023-06-13" },
+    { "productFamily": "Windows 10", "version": "21H2", "editionClass": "EnterpriseEducation", "eolDate": "2024-06-11" },
+    { "productFamily": "Windows 10", "version": "21H1", "editionClass": "HomePro", "eolDate": "2022-12-13" },
+    { "productFamily": "Windows 10", "version": "20H2", "editionClass": "HomePro", "eolDate": "2022-05-10" },
+    { "productFamily": "Windows 10", "version": "20H2", "editionClass": "EnterpriseEducation", "eolDate": "2023-05-09" },
+    { "productFamily": "Windows 10", "version": "2004", "editionClass": "HomePro", "eolDate": "2021-12-14" },
+    { "productFamily": "Windows 10", "version": "1909", "editionClass": "HomePro", "eolDate": "2021-05-11" },
+    { "productFamily": "Windows 10", "version": "1909", "editionClass": "EnterpriseEducation", "eolDate": "2022-05-10" },
+    { "productFamily": "Windows 10", "version": "1903", "editionClass": "HomePro", "eolDate": "2020-12-08" },
+    { "productFamily": "Windows 10", "version": "1809", "editionClass": "HomePro", "eolDate": "2020-11-10" },
+    { "productFamily": "Windows 10", "version": "1809", "editionClass": "EnterpriseEducation", "eolDate": "2021-05-11" },
+    { "productFamily": "Windows 10", "version": "1803", "editionClass": "HomePro", "eolDate": "2019-11-12" },
+    { "productFamily": "Windows 10", "version": "1709", "editionClass": "HomePro", "eolDate": "2019-04-09" },
+    { "productFamily": "Windows 10", "version": "1703", "editionClass": "HomePro", "eolDate": "2018-10-09" },
+    { "productFamily": "Windows 10", "version": "1607", "editionClass": "HomePro", "eolDate": "2018-04-10" },
+    { "productFamily": "Windows 10", "version": "1511", "editionClass": "HomePro", "eolDate": "2017-10-10" },
+    { "productFamily": "Windows 10", "version": "1507", "editionClass": "HomePro", "eolDate": "2017-05-09" }
+  ]
+}
